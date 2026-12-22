@@ -13,16 +13,6 @@ Smart control for a range hood with a **2-speed fan** and a **2-level light**, u
 - Relays default to **off** on boot, power loss or crash (COM/NO wiring)
 - Local API, OTA updates and a fallback Wi-Fi access point
 
-## Repository contents
-
-| File | Description |
-|---|---|
-| `range-hood-esp8266.yaml` | ESPHome config for ESP8266 (D1 mini pinout) |
-| `range-hood.yaml` | ESPHome config for ESP32 (`esp32dev`) |
-| `range-hood-wiring.svg` | Wiring diagram (control side and mains side), ESP8266 pins |
-
-Both configs pass `esphome config` validation. They have not been tested on real hardware by the author of this README, so test with the mains side disconnected first (see [First power-up](#first-power-up)).
-
 ## Hardware
 
 - ESP8266 board (D1 mini or NodeMCU) **or** ESP32 dev board
@@ -164,4 +154,4 @@ Later updates can be done over the air.
 
 ## License
 
-Add the license of your choice (for example MIT) as a `LICENSE` file.
+MIT
